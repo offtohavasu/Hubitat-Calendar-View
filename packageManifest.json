@@ -1,0 +1,19 @@
+{
+  "packageName": "Calendar View 2.0",
+  "author": "curtman3",
+  "version": "2.0.0",
+  "minimumHEVersion": "2.2.0",
+  "dateReleased": "2026-12-18",
+  "documentationLink": "https://github.com/curtman3/Hubitat-Calendar-View",
+  "licenseFile": "https://raw.githubusercontent.com/curtman3/Hubitat-Calendar-View/main/LICENSE",
+  "releaseNotes": "Initial public release.",
+  "drivers": [
+    {
+      "id": "5b0d3c2e-8f4a-4c7e-9d1b-2a6f8e3c4b70",
+      "name": "Calendar View 2.0",
+      "namespace": "curtman3",
+      "location": "https://raw.githubusercontent.com/curtman3/Hubitat-Calendar-View/main/drivers/Calendar_View.groovy",
+      "required": true
+    }
+  ]
+}
